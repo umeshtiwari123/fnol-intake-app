@@ -1,0 +1,314 @@
+[
+  {
+    "workflowId": "1",
+    "workflowName": "US & CA -Speciality",
+    "totalCases": "12",
+    "casesToReview": "6",
+    "createdDate": "Sep 21, 2024",
+    "lastUpdatedDate": "May 12, 2025",
+    "cases": [
+      {
+        "caseId": 12,
+        "caseName": "Case One",
+        "numberOfDocuments": 5,
+        "status": "FAILED",
+        "createdDate": "Jul 12, 2024",
+        "lastModifiedDate": "Aug 21, 2024"
+      },
+      {
+        "caseId": 44,
+        "caseName": "Case Seven",
+        "numberOfDocuments": 3,
+        "status": "PENDING REVIEW",
+        "createdDate": "Jul 12, 2024",
+        "lastModifiedDate": "Aug 21, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "2",
+    "workflowName": "GSL UK Wholesale Property",
+    "totalCases": "23",
+    "casesToReview": "12",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "May 10, 2025",
+    "cases": [
+      {
+        "caseId": 21,
+        "caseName": "Case Five",
+        "numberOfDocuments": 0,
+        "status": "PENDING REVIEW",
+        "createdDate": "Jun 12, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      },
+      {
+        "caseId": 23,
+        "caseName": "Case Six",
+        "numberOfDocuments": 3,
+        "status": "PENDING REVIEW",
+        "createdDate": "Aug 11, 2024",
+        "lastModifiedDate": "Aug 20, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "3",
+    "workflowName": "GSL UK Marine",
+    "totalCases": "22",
+    "casesToReview": "22",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Apr 08, 2025",
+    "cases": [
+      {
+        "caseId": 32,
+        "caseName": "Case Four",
+        "numberOfDocuments": 4,
+        "status": "PENDING REVIEW",
+        "createdDate": "Feb 14, 2024",
+        "lastModifiedDate": "Jun 11, 2024"
+      },
+      {
+        "caseId": 34,
+        "caseName": "Case Two",
+        "numberOfDocuments": 0,
+        "status": "PROCESSING",
+        "createdDate": "Aug 11, 2024",
+        "lastModifiedDate": "Aug 18, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "4",
+    "workflowName": "US & CA -Speciality",
+    "totalCases": "10",
+    "casesToReview": "10",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Mar 05, 2025",
+    "cases": [
+      {
+        "caseId": 15,
+        "caseName": "Case Ten",
+        "numberOfDocuments": 0,
+        "status": "PENDING REVIEWS",
+        "createdDate": "Sep 20, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      },
+      {
+        "caseId": 18,
+        "caseName": "Case Eleven",
+        "numberOfDocuments": 0,
+        "status": "PROCESSING",
+        "createdDate": "Jun 19, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "5",
+    "workflowName": "OLD Ireland Cargo",
+    "totalCases": "6",
+    "casesToReview": "4",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Feb 11, 2025",
+    "cases": [
+      {
+        "caseId": 11,
+        "caseName": "Case Nine",
+        "numberOfDocuments": 1,
+        "status": "IN REVIEW",
+        "createdDate": "Feb 14, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      },
+      {
+        "caseId": 22,
+        "caseName": "Case Three",
+        "numberOfDocuments": 5,
+        "status": "PROCESSING",
+        "createdDate": "May 23, 2024",
+        "lastModifiedDate": "Jul 12, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "6",
+    "workflowName": "OLD UK Cargo",
+    "totalCases": "3",
+    "casesToReview": "3",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Feb 10, 2025",
+    "cases": [
+      {
+        "caseId": 23,
+        "caseName": "Case Eight",
+        "numberOfDocuments": 0,
+        "status": "PROCESSING",
+        "createdDate": "Sep 20, 2024",
+        "lastModifiedDate": "Oct 20, 2024"
+      },
+      {
+        "caseId": 15,
+        "caseName": "Case Twelve",
+        "numberOfDocuments": 2,
+        "status": "IN REVIEW",
+        "createdDate": "Jun 15, 2024",
+        "lastModifiedDate": "Aug 20, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "7",
+    "workflowName": "OLD SG FNOL -Property",
+    "totalCases": "8",
+    "casesToReview": "8",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Jan 18, 2025",
+    "cases": [
+      {
+        "caseId": 32,
+        "caseName": "Case Four",
+        "numberOfDocuments": 4,
+        "status": "PENDING REVIEW",
+        "createdDate": "Feb 14, 2024",
+        "lastModifiedDate": "Jun 11, 2024"
+      },
+      {
+        "caseId": 44,
+        "caseName": "Case Seven",
+        "numberOfDocuments": 3,
+        "status": "PENDING REVIEW",
+        "createdDate": "May 23, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "8",
+    "workflowName": "OLD Painter of UK",
+    "totalCases": "6",
+    "casesToReview": "6",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Jan 12, 2025",
+    "cases": [
+      {
+        "caseId": 23,
+        "caseName": "Case Eight",
+        "numberOfDocuments": 0,
+        "status": "PROCESSING",
+        "createdDate": "Sep 20, 2024",
+        "lastModifiedDate": "Oct 20, 2024"
+      },
+      {
+        "caseId": 21,
+        "caseName": "Case Five",
+        "numberOfDocuments": 0,
+        "status": "PENDING REVIEW",
+        "createdDate": "Jun 12, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "9",
+    "workflowName": "US & CA -Speciality",
+    "totalCases": "7",
+    "casesToReview": "7",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Jan 09, 2025",
+    "cases": [
+      {
+        "caseId": 18,
+        "caseName": "Case Eleven",
+        "numberOfDocuments": 0,
+        "status": "PROCESSING",
+        "createdDate": "Jun 19, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      },
+      {
+        "caseId": 12,
+        "caseName": "Case One",
+        "numberOfDocuments": 5,
+        "status": "FAILED",
+        "createdDate": "Jul 12, 2024",
+        "lastModifiedDate": "Aug 21, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "10",
+    "workflowName": "OLD US & CA FNOL",
+    "totalCases": "12",
+    "casesToReview": "12",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Jan 08, 2025",
+    "cases": [
+      {
+        "caseId": 23,
+        "caseName": "Case Six",
+        "numberOfDocuments": 3,
+        "status": "PENDING REVIEWS",
+        "createdDate": "Aug 11, 2024",
+        "lastModifiedDate": "Aug 20, 2024"
+      },
+      {
+        "caseId": 44,
+        "caseName": "Case Seven",
+        "numberOfDocuments": 3,
+        "status": "PENDING REVIEWS",
+        "createdDate": "May 23, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "11",
+    "workflowName": "OLD Romania FNOL",
+    "totalCases": "10",
+    "casesToReview": "10",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Jan 05, 2025",
+    "cases": [
+      {
+        "caseId": 15,
+        "caseName": "Case Ten",
+        "numberOfDocuments": 0,
+        "status": "PENDING REVIEW",
+        "createdDate": "Sep 20, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      },
+      {
+        "caseId": 22,
+        "caseName": "Case Three",
+        "numberOfDocuments": 5,
+        "status": "PROCESSING",
+        "createdDate": "May 23, 2024",
+        "lastModifiedDate": "Jul 12, 2024"
+      }
+    ]
+  },
+  {
+    "workflowId": "12",
+    "workflowName": "Spain FNOL",
+    "totalCases": "15",
+    "casesToReview": "15",
+    "createdDate": "Sep 20, 2024",
+    "lastUpdatedDate": "Dec 19, 2025",
+    "cases": [
+      {
+        "caseId": 11,
+        "caseName": "Case Nine",
+        "numberOfDocuments": 1,
+        "status": "IN REVIEW",
+        "createdDate": "Feb 14, 2024",
+        "lastModifiedDate": "Sep 20, 2024"
+      },
+      {
+        "caseId": 32,
+        "caseName": "Case Four",
+        "numberOfDocuments": 4,
+        "status": "PENDING REVIEW",
+        "createdDate": "Feb 14, 2024",
+        "lastModifiedDate": "Jun 11, 2024"
+      }
+    ]
+  }
+]

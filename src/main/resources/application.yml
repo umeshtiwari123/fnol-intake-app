@@ -1,0 +1,10 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: fnol-dataintake-appservice
+  jackson:
+    serialization:
+      INDENT_OUTPUT: true
+      FAIL_ON_EMPTY_BEANS: false
+      WRITE_DATES_AS_TIMESTAMPS: false

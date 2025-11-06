@@ -1,0 +1,243 @@
+[
+  {
+    "caseId": 12,
+    "caseName": "Case One",
+    "numberOfDocuments": 5,
+    "status": "FAILED",
+    "hiddenData": "Retrieval Failed",
+    "createdDate": "Jul 12, 2024",
+    "documents": [
+      {
+        "documentId": 121,
+        "documentLabelName": "Document121.pdf"
+      },
+      {
+        "documentId": 122,
+        "documentLabelName": "Document122.pdf"
+      },
+      {
+        "documentId": 123,
+        "documentLabelName": "Document123.pdf"
+      },
+      {
+        "documentId": 124,
+        "documentLabelName": "Document124.pdf"
+      },
+      {
+        "documentId": 125,
+        "documentLabelName": "Document125.pdf"
+      }
+    ]
+  },
+  {
+    "caseId": 34,
+    "caseName": "Case Two",
+    "numberOfDocuments": 0,
+    "status": "PROCESSING",
+    "hiddenData": " ",
+    "createdDate": "Aug 11, 2024",
+    "lastModifiedDate": "Aug 18, 2024",
+    "documents": []
+  },
+  {
+    "caseId": 22,
+    "caseName": "Case Three",
+    "numberOfDocuments": 5,
+    "status": "PROCESSING",
+    "hiddenData": " ",
+    "createdDate": "May 23, 2024",
+    "lastModifiedDate": "Jul 12, 2024",
+    "documents": [
+      {
+        "documentId": 221,
+        "documentLabelName": "Document221.pdf"
+      },
+      {
+        "documentId": 222,
+        "documentLabelName": "Document222.pdf"
+      },
+      {
+        "documentId": 223,
+        "documentLabelName": "Document223.pdf"
+      },
+      {
+        "documentId": 224,
+        "documentLabelName": "Document224.pdf"
+      },
+      {
+        "documentId": 225,
+        "documentLabelName": "Document225.pdf"
+      }
+    ]
+  },
+  {
+    "caseId": 32,
+    "caseName": "Case Four",
+    "numberOfDocuments": 4,
+    "status": "PENDING REVIEWS",
+    "hiddenData": " ",
+    "createdDate": "Feb 14, 2024",
+    "lastModifiedDate": "Jun 11, 2024",
+    "documents": [
+      {
+        "documentId": 321,
+        "documentLabelName": "Document321.pdf"
+      },
+      {
+        "documentId": 322,
+        "documentLabelName": "Document322.pdf"
+      },
+      {
+        "documentId": 323,
+        "documentLabelName": "Document323.pdf"
+      },
+      {
+        "documentId": 324,
+        "documentLabelName": "Document324.pdf"
+      }
+    ]
+  },
+  {
+    "caseId": 21,
+    "caseName": "Case Five",
+    "numberOfDocuments": 0,
+    "status": "PENDING REVIEWS",
+    "hiddenData": " ",
+    "createdDate": "Jun 12, 2024",
+    "lastModifiedDate": "Sep 20, 2024",
+    "documents": []
+  },
+  {
+    "caseId": 23,
+    "caseName": "Case Six",
+    "numberOfDocuments": 3,
+    "status": "PENDING REVIEWS",
+    "hiddenData": " ",
+    "createdDate": "Aug 11, 2024",
+    "lastModifiedDate": "Aug 20, 2024",
+    "documents": [
+      {
+        "documentId": 231,
+        "documentLabelName": "Document231.pdf"
+      },
+      {
+        "documentId": 232,
+        "documentLabelName": "Document232.pdf"
+      },
+      {
+        "documentId": 233,
+        "documentLabelName": "Document233.pdf"
+      }
+    ]
+  },
+  {
+    "caseId": 23,
+    "caseName": "Case Six",
+    "numberOfDocuments": 3,
+    "status": "PENDING REVIEWS",
+    "hiddenData": " ",
+    "createdDate": "Aug 11, 2024",
+    "lastModifiedDate": "Aug 20, 2024",
+    "documents": [
+      {
+        "documentId": 231,
+        "documentLabelName": "Document231.pdf"
+      },
+      {
+        "documentId": 232,
+        "documentLabelName": "Document232.pdf"
+      },
+      {
+        "documentId": 233,
+        "documentLabelName": "Document233.pdf"
+      }
+    ]
+  },
+  {
+    "caseId": 44,
+    "caseName": "Case Seven",
+    "numberOfDocuments": 3,
+    "status": "PENDING REVIEWS",
+    "hiddenData": " ",
+    "createdDate": "May 23, 2024",
+    "lastModifiedDate": "Sep 20, 2024",
+    "documents": [
+      {
+        "documentId": 441,
+        "documentLabelName": "Document441.pdf"
+      },
+      {
+        "documentId": 442,
+        "documentLabelName": "Document442.pdf"
+      },
+      {
+        "documentId": 443,
+        "documentLabelName": "Document443.pdf"
+      }
+    ]
+  },
+  {
+    "caseId": 23,
+    "caseName": "Case Eight",
+    "numberOfDocuments": 0,
+    "status": "PROCESSING",
+    "hiddenData": " ",
+    "createdDate": "Sep 20, 2024",
+    "lastModifiedDate": "Oct 20, 2024",
+    "documents": []
+  },
+  {
+    "caseId": 11,
+    "caseName": "Case Nine",
+    "numberOfDocuments": 1,
+    "status": "IN REVIEW",
+    "hiddenData": " ",
+    "createdDate": "Feb 14, 2024",
+    "lastModifiedDate": "Sep 20, 2024",
+    "documents": [
+      {
+        "documentId": 113,
+        "documentLabelName": "Document113.pdf"
+      }
+    ]
+  },
+  {
+    "caseId": 15,
+    "caseName": "Case Ten",
+    "numberOfDocuments": 0,
+    "status": "PENDING REVIEWS",
+    "hiddenData": " ",
+    "createdDate": "Sep 20, 2024",
+    "lastModifiedDate": "Sep 20, 2024",
+    "documents": []
+  },
+  {
+    "caseId": 18,
+    "caseName": "Case Eleven",
+    "numberOfDocuments": 0,
+    "status": "PROCESSING",
+    "hiddenData": " ",
+    "createdDate": "Jun 19, 2024",
+    "lastModifiedDate": "Sep 20, 2024",
+    "documents": []
+  },
+  {
+    "caseId": 15,
+    "caseName": "Case Twelve",
+    "numberOfDocuments": 2,
+    "status": "IN REVIEW",
+    "hiddenData": " ",
+    "createdDate": "Jun 15, 2024",
+    "lastModifiedDate": "Aug 20, 2024",
+    "documents": [
+      {
+        "documentId": 151,
+        "documentLabelName": "Document151.pdf"
+      },
+      {
+        "documentId": 152,
+        "documentLabelName": "Document152.pdf"
+      }
+    ]
+  }
+]
